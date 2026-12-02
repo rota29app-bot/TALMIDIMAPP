@@ -168,11 +168,20 @@ function StagePageContent() {
     setDiarioSaving(true);
     const { data: { session } } = await supabase.auth.getSession();
     if (session) {
-      await supabase.from("user_diary").insert({
+      const { error } = await supabase.from("user_diary").insert({
         user_id: session.user.id,
         vivido_hoje: diarioVivido || "—",
         deus_falou: diarioDeusFalou || "—",
       });
+      if (error) {
+        setDiarioSaving(false);
+        alert("Não foi possível salvar seu registro. Tente novamente.");
+        return;
+      }
+    } else {
+      setDiarioSaving(false);
+      alert("Sua sessão expirou. Entre novamente para salvar o registro.");
+      return;
     }
     setDiarioSaving(false);
     setDiarioSaved(true);
@@ -196,11 +205,20 @@ function StagePageContent() {
     setDiarioSaving(true);
     const { data: { session } } = await supabase.auth.getSession();
     if (session) {
-      await supabase.from("user_diary").insert({
+      const { error } = await supabase.from("user_diary").insert({
         user_id: session.user.id,
         vivido_hoje: vivido || "—",
         deus_falou: deusFalou || "—",
       });
+      if (error) {
+        setDiarioSaving(false);
+        alert("Não foi possível salvar seu registro. Tente novamente.");
+        return;
+      }
+    } else {
+      setDiarioSaving(false);
+      alert("Sua sessão expirou. Entre novamente para salvar o registro.");
+      return;
     }
     setDiarioSaving(false);
     setMemoriaSaved(true);
@@ -222,11 +240,20 @@ function StagePageContent() {
     setDiarioSaving(true);
     const { data: { session } } = await supabase.auth.getSession();
     if (session) {
-      await supabase.from("user_diary").insert({
+      const { error } = await supabase.from("user_diary").insert({
         user_id: session.user.id,
         vivido_hoje: vivido || "—",
         deus_falou: deusFalou || "—",
       });
+      if (error) {
+        setDiarioSaving(false);
+        alert("Não foi possível salvar seu registro. Tente novamente.");
+        return;
+      }
+    } else {
+      setDiarioSaving(false);
+      alert("Sua sessão expirou. Entre novamente para salvar o registro.");
+      return;
     }
     setDiarioSaving(false);
     setDiarioSaved(true);
@@ -447,7 +474,7 @@ function StagePageContent() {
           >
              <div className="relative w-[95px] h-[35px] mb-8 mt-0">
                {/* Reduzindo o scale para 1.7 e retornando o pt para 10 para alinhar com o coração sem esmagar o número */}
-               <Image src="/logo.png" alt="Talmidim Logo" fill className="object-contain dark:invert opacity-90 scale-[1.7] origin-center" />
+               <Image src="/logo.png" alt="ROTA29" fill className="object-contain dark:invert opacity-90 scale-[1.7] origin-center" />
              </div>
              
              <h1 className="text-[54px] font-black text-text-main leading-[0.8] tracking-tighter">
