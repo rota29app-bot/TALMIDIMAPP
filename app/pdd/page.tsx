@@ -108,7 +108,7 @@ export default function PDDPage() {
         {/* Enquadramento do conceito (ET-003, tela 7): o PDD é seu, o app só
             apresenta a ideia e te ajuda a registrar — não escreve por você. */}
         <p className="text-[13px] text-[#888888] italic leading-relaxed -mt-2">
-          O Plano de Desenvolvimento Discipular (PDD) é uma ferramenta pessoal de reflexão e planejamento — ele pertence exclusivamente a você. O Talmidim não cria nem orienta seu PDD; sua função é apenas te ajudar a registrar, diante de Deus, um compromisso intencional com seu crescimento espiritual.
+          O Plano de Desenvolvimento Discipular (PDD) é uma ferramenta pessoal de reflexão e planejamento — ele pertence exclusivamente a você. O ROTA29 não cria nem orienta seu PDD; sua função é apenas te ajudar a registrar, diante de Deus, um compromisso intencional com seu crescimento espiritual.
         </p>
 
         {/* Passo 1 */}
