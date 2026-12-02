@@ -16,13 +16,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Talmidim",
-  description: "Jornada Urbana",
+  title: "ROTA29",
+  description: "Jornada de discipulado cristão do ROTA29",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Talmidim",
+    title: "ROTA29",
   },
 };
 
@@ -30,8 +30,6 @@ export const viewport: Viewport = {
   themeColor: "#0a0f0a",
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
 };
 
 export default function RootLayout({
