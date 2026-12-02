@@ -1,7 +1,7 @@
 {
-  "name": "Talmidim - Jornada Urbana",
-  "short_name": "Talmidim",
-  "description": "Um caminho para viver o discipulado real.",
+  "name": "ROTA29 — Jornada de Discipulado",
+  "short_name": "ROTA29",
+  "description": "Jornada de discipulado cristão do ROTA29.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#000000",
