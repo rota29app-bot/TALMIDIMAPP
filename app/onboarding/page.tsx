@@ -37,7 +37,7 @@ const screens: Screen[] = [
   {
     icon: WalkIcon,
     lines: [
-      "Bem-vindo ao Talmidim!",
+      "Bem-vindo ao ROTA29!",
       "Você está iniciando uma jornada para crescer como discípulo de Jesus. Mais do que aprender conteúdos, você será convidado a viver a Palavra de Deus no cotidiano, um passo de cada vez.",
     ],
     buttonLabel: "Começar",
@@ -45,16 +45,16 @@ const screens: Screen[] = [
   {
     icon: CompassIcon,
     lines: [
-      "Por que o Talmidim existe?",
-      "Muitos cristãos desejam amadurecer na fé, mas nem sempre conseguem transformar conhecimento em prática. O Talmidim foi criado para incentivar hábitos que aproximam a vida do discípulo do modo de viver de Cristo.",
+      "Por que o ROTA29 existe?",
+      "Muitos cristãos desejam amadurecer na fé, mas nem sempre conseguem transformar conhecimento em prática. O ROTA29 foi criado para incentivar hábitos que aproximam a vida do discípulo do modo de viver de Cristo.",
     ],
     buttonLabel: "Entendi",
   },
   {
     icon: WalkIcon,
     lines: [
-      "O que é o Talmidim?",
-      "'Talmid' significa discípulo. O Talmidim é uma jornada que integra conhecimento bíblico, práticas espirituais e missão no cotidiano, formando discípulos que vivem a fé todos os dias.",
+      "O que é o ROTA29?",
+      "O ROTA29 é uma jornada que integra conhecimento bíblico, práticas espirituais e missão no cotidiano, formando discípulos que vivem a fé todos os dias.",
     ],
     buttonLabel: "Continuar",
   },
