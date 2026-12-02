@@ -38,7 +38,7 @@ const screens = [
       "PDD é o seu Plano de Ação de Desenvolvimento Discipular — um compromisso pessoal, escrito diante de Deus, para se tornar praticante da Palavra e não só ouvinte.",
       "Você escolhe até 2 áreas da sua vida espiritual que quer desenvolver nas próximas 3 semanas, e assume o compromisso de agir nelas todos os dias.",
       "Foco: até 2 áreas do seu Radar. Duração: 3 semanas de prática diária. Termina com uma assinatura de compromisso.",
-      "O PDD é seu — o Talmidim só te ajuda a registrar essa decisão.",
+      "O PDD é seu — o ROTA29 só te ajuda a registrar essa decisão.",
     ],
     buttonLabel: "Entendi, vamos montar meu PDD",
   },
