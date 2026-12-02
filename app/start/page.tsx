@@ -249,7 +249,7 @@ export default function StartPage() {
 
           {/* LOGO */}
           <div className="relative w-[240px] h-[140px] flex-shrink-0">
-            <Image src="/logo.png" alt="Talmidim Logo" fill className="object-contain scale-[1.8] origin-center drop-shadow-sm" priority />
+            <Image src="/logo.png" alt="ROTA29" fill className="object-contain scale-[1.8] origin-center drop-shadow-sm" priority />
           </div>
 
           {/* TIPOGRAFIA: Bem-vindo ao caminho */}
