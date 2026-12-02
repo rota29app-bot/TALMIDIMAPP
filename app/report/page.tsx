@@ -92,7 +92,7 @@ export default function ReportPage() {
       const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
       
       pdf.addImage(imgData, "PNG", 0, 0, pdfWidth, pdfHeight);
-      pdf.save(`Relatorio_Talmidim_${userData.name.replace(/\s+/g, '_')}.pdf`);
+      pdf.save(`Relatorio_ROTA29_${userData.name.replace(/\s+/g, '_')}.pdf`);
     } catch (err) {
       console.error("Erro ao gerar PDF:", err);
       alert("Houve um erro ao gerar o PDF.");
@@ -159,10 +159,10 @@ export default function ReportPage() {
           <div className="border-b-2 border-[#c69b5c]/30 pb-8 mb-10 flex justify-between items-end">
             <div>
               <h1 className="text-[48px] font-serif font-black text-white leading-none tracking-tight mb-2">
-                Relatório Talmidim
+                Relatório ROTA29
               </h1>
               <p className="text-[18px] text-[#c69c6d] uppercase tracking-widest font-bold">
-                Jornada Urbana
+                ROTA29
               </p>
             </div>
             <div className="text-right">
