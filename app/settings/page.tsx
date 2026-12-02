@@ -77,7 +77,7 @@ export default function SettingsPage() {
     
     if (result === "granted") {
       new Notification("Notificações Ativadas!", {
-        body: "Você receberá lembretes para sua jornada Talmidim.",
+        body: "Você receberá lembretes para sua jornada no ROTA29.",
         icon: "/icons/icon-192x192.png"
       });
     }
